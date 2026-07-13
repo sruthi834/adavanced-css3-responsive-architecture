@@ -1,1 +1,1 @@
-# adavanced-css3-responsive-architecture
+# Advanced-CSS3-Responsive-Architecture
